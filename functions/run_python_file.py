@@ -14,7 +14,7 @@ def run_python_file(working_directory, file_path, args=[]):
         return f'Error: {str(e)}'
 
     if not os.path.isfile(file_abs_path):
-        return f'Error: File "{file_path}" not found'
+        return f'Error: File "{file_path}" does not exist'
 
     try:
         valid_target_dir = os.path.commonpath([working_abs_path, file_abs_path]) == working_abs_path
